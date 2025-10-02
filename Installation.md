@@ -37,4 +37,4 @@ sudo chmod 600 .env
 docker compose --build -d
 ```
 
-> En cas de soucis, reportez-vous à la section 🐛 Résolution de Problèmes Courants dans le [readme](https://github.com/remiv1/Intranet###🐛%20Résolution%20de%20Problèmes%20Courants)
+> En cas de soucis, reportez-vous à la section 🐛 Résolution de Problèmes Courants dans le [readme](https://github.com/remiv1/Intranet###🐛-Résolution-de-Problèmes-Courants)
