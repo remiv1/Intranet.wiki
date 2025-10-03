@@ -1,7 +1,7 @@
 # Bienvenue sur le Wiki
 
 0. [Installation](https://github.com/remiv1/Intranet/wiki/Installation)
-1. Premiers pas
+1. [Premiers pas](https://github.com/remiv1/Intranet/wiki/Premiers-pas)
 2. Les contrats
   2.1 Les contacts
   2.2 Les évènements
