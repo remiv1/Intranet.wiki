@@ -60,3 +60,7 @@ Après avoir coché les trois cases d'acceptation, vous pourrez accéder à la f
 Lors du clic, un code OTP est envoyé par mail au signataire. Il suffit alors de signer et de recopier le code OTP pour valider.
 
 > Quand le dernier signataire a réalisé la signature électronique, le document signé est alors envoyé par mail à l'expéditeur et à l'ensemble des signataires et conservé en base de données durant la période d'archivage définie.
+
+<img width="1331" height="714" alt="image" src="https://github.com/user-attachments/assets/f187d338-104a-43f6-a90d-f959e592dd26" />
+
+<img width="741" height="441" alt="image" src="https://github.com/user-attachments/assets/0668cf63-cde4-4136-8d7f-d21ac92bdc23" />
