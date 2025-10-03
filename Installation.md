@@ -1,3 +1,7 @@
+---
+Auteur: Rémi Verschuur
+Version 1.0
+---
 # 🚀 Guide d'Installation Rapide - Intranet
 
 ## Installation en 5 minutes
