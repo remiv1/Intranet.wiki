@@ -1,5 +1,4 @@
 * Les fonctionnalités
-
 ***
 1. Les Contrats
 2. Les contacts
