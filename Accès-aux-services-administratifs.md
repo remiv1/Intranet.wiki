@@ -2,8 +2,8 @@
 
 Lorsque vous arrivez sur l'espace administratif, vous êtes invités à aller sur l'un des trois accès :
 1. Déposer un document pour signature
-2. Accéder à la liste des documents à signer (non construit)
-3. Créer un document à faire signer depuis un modèle (non construit)
+2. Accéder à la liste des documents à signer
+3. Créer un document à faire signer depuis un modèle (non construit encore)
 
 ## Déposer un document pour signature
 
