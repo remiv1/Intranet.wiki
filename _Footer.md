@@ -1,1 +1,1 @@
-*Développé par Rémi Verschuur | [remiv1@gmail.com](mailto:remiv1@gmail.com)*
+_Développé par Rémi Verschuur | [rverschuur@audit-io.fr](mailto:rverschuur@audit-io.fr)_
